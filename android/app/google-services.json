@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867523214786",
+    "project_id": "swaplink-ed8b0",
+    "storage_bucket": "swaplink-ed8b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867523214786:android:fa3240dde5c754524bea5b",
+        "android_client_info": {
+          "package_name": "com.example.swaplink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDGL8cBytMvCrKcpNcA4fsNN7len4XiKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
